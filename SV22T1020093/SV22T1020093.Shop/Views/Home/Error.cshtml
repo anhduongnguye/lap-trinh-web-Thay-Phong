@@ -1,0 +1,9 @@
+@model ErrorViewModel
+@{
+    ViewData["Title"] = "Lỗi";
+}
+<h1 class="text-danger">Đã xảy ra lỗi.</h1>
+@if (Model.ShowRequestId)
+{
+    <p class="text-muted"><small>Request ID: @Model.RequestId</small></p>
+}

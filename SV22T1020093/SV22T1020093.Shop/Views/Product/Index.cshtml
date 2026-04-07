@@ -1,0 +1,54 @@
+@model ProductSearchInput
+@{
+    ViewData["Title"] = "Mặt hàng";
+}
+<h1 class="mb-3">Mặt hàng</h1>
+<p class="text-muted mb-3">Tìm nhanh sản phẩm phù hợp với ngân sách của bạn.</p>
+
+<div class="card mb-3">
+    <div class="card-body">
+        <form id="formSearch"
+              method="get"
+              action="@Url.Action("Search", "Product")"
+              data-target="searchResult"
+              onsubmit="paginationSearch(event, this, 1)">
+
+            <input type="hidden" asp-for="PageSize" />
+            <input type="hidden" asp-for="SupplierID" />
+            <input type="hidden" name="OnlySelling" value="true" />
+
+            <div class="row g-3 align-items-end">
+                <div class="col-md-4">
+                    <label class="form-label">Tên hàng</label>
+                    <input type="text" asp-for="SearchValue" class="form-control" placeholder="Tìm theo tên" autofocus />
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label">Loại hàng</label>
+                    <select asp-for="CategoryID" class="form-select" asp-items="ViewBag.Categories as IEnumerable<SelectListItem>"></select>
+                </div>
+                <div class="col-md-2">
+                    <label class="form-label">Giá từ</label>
+                    <input type="number" asp-for="MinPrice" class="form-control" step="0.01" />
+                </div>
+                <div class="col-md-2">
+                    <label class="form-label">Giá đến</label>
+                    <input type="number" asp-for="MaxPrice" class="form-control" step="0.01" />
+                </div>
+                <div class="col-md-1 d-flex align-items-end">
+                    <button type="submit" class="btn btn-primary w-100">Tìm kiếm</button>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div id="searchResult"></div>
+
+@section Scripts {
+    <script src="~/js/site.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            paginationSearch(null, document.getElementById("formSearch"), @Model.Page);
+        });
+    </script>
+}

@@ -1,0 +1,81 @@
+﻿@model Product
+@{
+    ViewBag.Title = "Chi tiết sản phẩm";
+    var attributes = ViewBag.Attributes as List<ProductAttribute> ?? new List<ProductAttribute>();
+    var photos = ViewBag.Photos as List<ProductPhoto> ?? new List<ProductPhoto>();
+}
+
+<div class="card">
+    <div class="card-header bg-secondary">
+        <h3 class="card-title">
+            <i class="fa-solid fa-box me-2"></i>
+            Chi tiết sản phẩm
+        </h3>
+    </div>
+
+    <div class="card-body">
+        <div class="row">
+            <div class="col-md-4 text-center">
+                <img src="~/images/products/@(string.IsNullOrWhiteSpace(Model.Photo) ? "nophoto.png" : Model.Photo)"
+                     class="img-fluid rounded shadow-sm mb-3"
+                     style="max-height:300px; object-fit:cover;">
+                <div>
+                    <span class="badge @(Model.IsSelling ? "bg-success" : "bg-secondary")">
+                        @(Model.IsSelling ? "Đang bán" : "Ngừng bán")
+                    </span>
+                </div>
+            </div>
+
+            <div class="col-md-8">
+                <h3 class="fw-bold">@Model.ProductName</h3>
+                <p class="text-muted">@Model.ProductDescription</p>
+                <hr>
+                <div class="row mb-2"><div class="col-sm-4 fw-bold">Nhà cung cấp:</div><div class="col-sm-8">@Model.SupplierID</div></div>
+                <div class="row mb-2"><div class="col-sm-4 fw-bold">Loại hàng:</div><div class="col-sm-8">@Model.CategoryID</div></div>
+                <div class="row mb-2"><div class="col-sm-4 fw-bold">Đơn vị:</div><div class="col-sm-8">@Model.Unit</div></div>
+                <div class="row mb-3"><div class="col-sm-4 fw-bold">Giá:</div><div class="col-sm-8 text-danger fs-4 fw-bold">@Model.Price.ToString("N0") đ</div></div>
+            </div>
+        </div>
+
+        <hr>
+        <div class="d-flex justify-content-between align-items-center mb-2">
+            <h4><i class="fa-solid fa-sliders me-2"></i>Thuộc tính sản phẩm</h4>
+            <a href="~/Product/CreateAttribute/@Model.ProductID" class="btn btn-sm btn-primary">Thêm thuộc tính</a>
+        </div>
+        <table class="table table-bordered table-hover">
+            <thead class="table-light text-center"><tr><th>Tên thuộc tính</th><th>Giá trị</th><th>Hành động</th></tr></thead>
+            <tbody>
+                @foreach (var item in attributes)
+                {
+                    <tr>
+                        <td>@item.AttributeName</td>
+                        <td>@item.AttributeValue</td>
+                        <td class="text-center">
+                            <a class="btn btn-sm btn-warning" href="~/Product/EditAttribute/@Model.ProductID?attributeId=@item.AttributeID"><i class="fa fa-pen"></i></a>
+                            <a class="btn btn-sm btn-danger" href="~/Product/DeleteAttribute/@Model.ProductID?attributeId=@item.AttributeID"><i class="fa-solid fa-trash"></i></a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+        <hr>
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h4><i class="fa-solid fa-images me-2"></i>Hình ảnh sản phẩm</h4>
+            <a href="~/Product/CreatePhoto/@Model.ProductID" class="btn btn-primary btn-sm"><i class="fa fa-camera me-1"></i>Thêm ảnh</a>
+        </div>
+        <div class="row">
+            @foreach (var photo in photos)
+            {
+                <div class="col-md-3 mb-3">
+                    <img src="~/images/products/@photo.Photo" class="img-fluid rounded shadow-sm" style="height:180px; width:100%; object-fit:cover;">
+                </div>
+            }
+        </div>
+    </div>
+
+    <div class="card-footer text-end">
+        <a asp-action="Index" class="btn btn-outline-secondary"><i class="fa fa-arrow-left me-1"></i>Quay lại</a>
+        <a asp-action="Edit" asp-route-id="@Model.ProductID" class="btn btn-success"><i class="fa fa-pen me-1"></i>Chỉnh sửa sản phẩm</a>
+    </div>
+</div>

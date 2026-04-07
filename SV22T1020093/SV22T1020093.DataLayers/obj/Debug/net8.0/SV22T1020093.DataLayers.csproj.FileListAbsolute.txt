@@ -1,0 +1,60 @@
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.DataLayers/bin/Debug/net8.0/SV22T1020093.DataLayers.deps.json
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.DataLayers/bin/Debug/net8.0/SV22T1020093.DataLayers.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.DataLayers/bin/Debug/net8.0/SV22T1020093.DataLayers.pdb
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.DataLayers/bin/Debug/net8.0/SV22T1020093.Models.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.DataLayers/bin/Debug/net8.0/SV22T1020093.Models.pdb
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T1020093.DataLayers.csproj.AssemblyReference.cache
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T1020093.DataLayers.GeneratedMSBuildEditorConfig.editorconfig
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T1020093.DataLayers.AssemblyInfoInputs.cache
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T1020093.DataLayers.AssemblyInfo.cs
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T1020093.DataLayers.csproj.CoreCompileInputs.cache
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T102.0A877DB7.Up2Date
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T1020093.DataLayers.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/refint/SV22T1020093.DataLayers.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T1020093.DataLayers.pdb
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/ref/SV22T1020093.DataLayers.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.DataLayers/bin/Debug/net8.0/SV22T1020093.DataLayers.deps.json
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.DataLayers/bin/Debug/net8.0/SV22T1020093.DataLayers.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.DataLayers/bin/Debug/net8.0/SV22T1020093.DataLayers.pdb
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.DataLayers/bin/Debug/net8.0/SV22T1020093.Models.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.DataLayers/bin/Debug/net8.0/SV22T1020093.Models.pdb
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T1020093.DataLayers.csproj.AssemblyReference.cache
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T1020093.DataLayers.GeneratedMSBuildEditorConfig.editorconfig
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T1020093.DataLayers.AssemblyInfoInputs.cache
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T1020093.DataLayers.AssemblyInfo.cs
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T1020093.DataLayers.csproj.CoreCompileInputs.cache
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T102.AF00F30E.Up2Date
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T1020093.DataLayers.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/refint/SV22T1020093.DataLayers.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T1020093.DataLayers.pdb
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/ref/SV22T1020093.DataLayers.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.DataLayers/bin/Debug/net8.0/SV22T1020093.DataLayers.deps.json
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.DataLayers/bin/Debug/net8.0/SV22T1020093.DataLayers.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.DataLayers/bin/Debug/net8.0/SV22T1020093.DataLayers.pdb
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.DataLayers/bin/Debug/net8.0/SV22T1020093.Models.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.DataLayers/bin/Debug/net8.0/SV22T1020093.Models.pdb
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T1020093.DataLayers.csproj.AssemblyReference.cache
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T1020093.DataLayers.GeneratedMSBuildEditorConfig.editorconfig
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T1020093.DataLayers.AssemblyInfoInputs.cache
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T1020093.DataLayers.AssemblyInfo.cs
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T1020093.DataLayers.csproj.CoreCompileInputs.cache
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T102.AF00F30E.Up2Date
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T1020093.DataLayers.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/refint/SV22T1020093.DataLayers.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T1020093.DataLayers.pdb
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/ref/SV22T1020093.DataLayers.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.DataLayers/bin/Debug/net8.0/SV22T1020093.DataLayers.deps.json
+/Users/giau/Documents/SV22T1020093/SV22T1020093.DataLayers/bin/Debug/net8.0/SV22T1020093.DataLayers.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.DataLayers/bin/Debug/net8.0/SV22T1020093.DataLayers.pdb
+/Users/giau/Documents/SV22T1020093/SV22T1020093.DataLayers/bin/Debug/net8.0/SV22T1020093.Models.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.DataLayers/bin/Debug/net8.0/SV22T1020093.Models.pdb
+/Users/giau/Documents/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T1020093.DataLayers.csproj.AssemblyReference.cache
+/Users/giau/Documents/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T1020093.DataLayers.GeneratedMSBuildEditorConfig.editorconfig
+/Users/giau/Documents/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T1020093.DataLayers.AssemblyInfoInputs.cache
+/Users/giau/Documents/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T1020093.DataLayers.AssemblyInfo.cs
+/Users/giau/Documents/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T1020093.DataLayers.csproj.CoreCompileInputs.cache
+/Users/giau/Documents/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T102.AF00F30E.Up2Date
+/Users/giau/Documents/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T1020093.DataLayers.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/refint/SV22T1020093.DataLayers.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/SV22T1020093.DataLayers.pdb
+/Users/giau/Documents/SV22T1020093/SV22T1020093.DataLayers/obj/Debug/net8.0/ref/SV22T1020093.DataLayers.dll

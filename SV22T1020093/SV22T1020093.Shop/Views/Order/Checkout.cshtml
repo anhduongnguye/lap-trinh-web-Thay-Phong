@@ -1,0 +1,18 @@
+@{
+    ViewData["Title"] = "Đặt hàng";
+}
+<h1>Đặt hàng</h1>
+@Html.ValidationSummary(false, "", new { @class = "text-danger" })
+<form method="post" class="col-md-6">
+    @Html.AntiForgeryToken()
+    <div class="mb-3">
+        <label class="form-label">Tỉnh/thành giao hàng</label>
+        <select name="province" class="form-select" asp-items="ViewBag.Provinces as IEnumerable<SelectListItem>"></select>
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Địa chỉ giao hàng</label>
+        <textarea name="address" class="form-control" rows="3" required></textarea>
+    </div>
+    <button type="submit" class="btn btn-primary">Xác nhận đặt hàng</button>
+    <a href="~/Cart" class="btn btn-link">Quay lại giỏ</a>
+</form>

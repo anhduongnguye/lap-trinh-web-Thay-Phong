@@ -1,0 +1,51 @@
+@model OrderViewInfo
+@{
+    ViewData["Title"] = "Đơn hàng #" + Model.OrderID;
+    var details = ViewBag.OrderDetails as List<OrderDetailViewInfo> ?? new List<OrderDetailViewInfo>();
+}
+<h1>Đơn hàng #@Model.OrderID</h1>
+<dl class="row">
+    <dt class="col-sm-3">Thời điểm đặt</dt>
+    <dd class="col-sm-9">@Model.OrderTime.ToString("dd/MM/yyyy HH:mm")</dd>
+    <dt class="col-sm-3">Trạng thái</dt>
+    <dd class="col-sm-9">@OrderStatusText(Model.Status)</dd>
+    <dt class="col-sm-3">Giao hàng</dt>
+    <dd class="col-sm-9">@Model.DeliveryProvince — @Model.DeliveryAddress</dd>
+</dl>
+<h2>Chi tiết</h2>
+<table class="table">
+    <thead>
+        <tr>
+            <th>Tên hàng</th>
+            <th>Đơn giá</th>
+            <th>SL</th>
+            <th>Thành tiền</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var d in details)
+        {
+            <tr>
+                <td>@d.ProductName</td>
+                <td>@d.SalePrice.ToString("N0") đ</td>
+                <td>@d.Quantity</td>
+                <td>@d.TotalPrice.ToString("N0") đ</td>
+            </tr>
+        }
+    </tbody>
+</table>
+<p class="fw-bold">Tổng: @details.Sum(x => x.TotalPrice).ToString("N0") đ</p>
+<a href="~/Order/MyOrders" class="btn btn-outline-primary">Danh sách đơn</a>
+
+@functions {
+    string OrderStatusText(OrderStatusEnum s) => s switch
+    {
+        OrderStatusEnum.New => "Chờ xác nhận",
+        OrderStatusEnum.Accepted => "Đã duyệt",
+        OrderStatusEnum.Shipping => "Đang giao hàng",
+        OrderStatusEnum.Completed => "Hoàn tất",
+        OrderStatusEnum.Rejected => "Bị từ chối",
+        OrderStatusEnum.Cancelled => "Đã hủy",
+        _ => s.ToString()
+    };
+}

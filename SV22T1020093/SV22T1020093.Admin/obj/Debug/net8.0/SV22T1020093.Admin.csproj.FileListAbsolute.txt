@@ -1,0 +1,351 @@
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/appsettings.Development.json
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/appsettings.json
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Admin.staticwebassets.runtime.json
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Admin.staticwebassets.endpoints.json
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Admin.exe
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Admin.deps.json
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Admin.runtimeconfig.json
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Admin.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Admin.pdb
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.BusinessLayers.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.DataLayers.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Models.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.BusinessLayers.pdb
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.DataLayers.pdb
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Models.pdb
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.csproj.AssemblyReference.cache
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/rpswa.dswa.cache.json
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.GeneratedMSBuildEditorConfig.editorconfig
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.AssemblyInfoInputs.cache
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.AssemblyInfo.cs
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.csproj.CoreCompileInputs.cache
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.MvcApplicationPartsAssemblyInfo.cache
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.RazorAssemblyInfo.cache
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.RazorAssemblyInfo.cs
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/rjimswa.dswa.cache.json
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/rjsmrazor.dswa.cache.json
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/rjsmcshtml.dswa.cache.json
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/scopedcss/bundle/SV22T1020093.Admin.styles.css
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/scopedcss/projectbundle/SV22T1020093.Admin.bundle.scp.css
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/staticwebassets.build.json
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/staticwebassets.build.json.cache
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/staticwebassets.development.json
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/staticwebassets.build.endpoints.json
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/staticwebassets.upToDateCheck.txt
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T102.10CA2FF3.Up2Date
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/refint/SV22T1020093.Admin.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.pdb
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.genruntimeconfig.cache
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/ref/SV22T1020093.Admin.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Azure.Core.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Azure.Identity.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Dapper.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Bcl.AsyncInterfaces.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Data.SqlClient.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Extensions.Caching.Memory.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Extensions.Logging.Abstractions.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Extensions.Options.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Identity.Client.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Identity.Client.Extensions.Msal.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.IdentityModel.Abstractions.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.IdentityModel.JsonWebTokens.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.IdentityModel.Logging.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.IdentityModel.Tokens.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.SqlServer.Server.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/System.ClientModel.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/System.Configuration.ConfigurationManager.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/System.Diagnostics.EventLog.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/System.IdentityModel.Tokens.Jwt.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/System.Memory.Data.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/System.Security.Cryptography.Pkcs.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/System.Security.Cryptography.ProtectedData.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/cs/Microsoft.Data.SqlClient.resources.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/de/Microsoft.Data.SqlClient.resources.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/es/Microsoft.Data.SqlClient.resources.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/fr/Microsoft.Data.SqlClient.resources.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/it/Microsoft.Data.SqlClient.resources.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/ja/Microsoft.Data.SqlClient.resources.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/ko/Microsoft.Data.SqlClient.resources.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/pl/Microsoft.Data.SqlClient.resources.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/pt-BR/Microsoft.Data.SqlClient.resources.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/ru/Microsoft.Data.SqlClient.resources.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/tr/Microsoft.Data.SqlClient.resources.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/zh-Hans/Microsoft.Data.SqlClient.resources.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/zh-Hant/Microsoft.Data.SqlClient.resources.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/unix/lib/net8.0/Microsoft.Data.SqlClient.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/win/lib/net8.0/Microsoft.Data.SqlClient.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/win/lib/net8.0/System.Diagnostics.EventLog.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/win/lib/net8.0/System.Security.Cryptography.Pkcs.dll
+D:/N4/Visual Studio/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Newtonsoft.Json.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/appsettings.Development.json
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/appsettings.json
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Admin.staticwebassets.runtime.json
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Admin.staticwebassets.endpoints.json
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Admin
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Admin.deps.json
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Admin.runtimeconfig.json
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Admin.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Admin.pdb
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Azure.Core.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Azure.Identity.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Dapper.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Bcl.AsyncInterfaces.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Data.SqlClient.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Extensions.Caching.Memory.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Extensions.Logging.Abstractions.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Extensions.Options.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Identity.Client.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Identity.Client.Extensions.Msal.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.IdentityModel.Abstractions.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.IdentityModel.Logging.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.IdentityModel.Tokens.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.SqlServer.Server.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Newtonsoft.Json.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/System.ClientModel.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/System.Configuration.ConfigurationManager.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/System.Diagnostics.EventLog.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/System.IdentityModel.Tokens.Jwt.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/System.Memory.Data.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/System.Security.Cryptography.Pkcs.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/System.Security.Cryptography.ProtectedData.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/cs/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/de/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/es/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/fr/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/it/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/ja/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/ko/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/pl/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/pt-BR/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/ru/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/tr/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/zh-Hans/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/zh-Hant/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/unix/lib/net8.0/Microsoft.Data.SqlClient.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/win/lib/net8.0/Microsoft.Data.SqlClient.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/win/lib/net8.0/System.Diagnostics.EventLog.Messages.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/win/lib/net8.0/System.Diagnostics.EventLog.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/win/lib/net8.0/System.Security.Cryptography.Pkcs.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.BusinessLayers.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.DataLayers.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Models.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.BusinessLayers.pdb
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.DataLayers.pdb
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Models.pdb
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.csproj.AssemblyReference.cache
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/rpswa.dswa.cache.json
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.GeneratedMSBuildEditorConfig.editorconfig
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.AssemblyInfoInputs.cache
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.AssemblyInfo.cs
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.csproj.CoreCompileInputs.cache
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.MvcApplicationPartsAssemblyInfo.cache
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.RazorAssemblyInfo.cache
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.RazorAssemblyInfo.cs
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/rjimswa.dswa.cache.json
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/rjsmrazor.dswa.cache.json
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/rjsmcshtml.dswa.cache.json
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/scopedcss/bundle/SV22T1020093.Admin.styles.css
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/scopedcss/projectbundle/SV22T1020093.Admin.bundle.scp.css
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/staticwebassets.build.json
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/staticwebassets.build.json.cache
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/staticwebassets.development.json
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/staticwebassets.build.endpoints.json
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/swae.build.ex.cache
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T102.80623E1A.Up2Date
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/refint/SV22T1020093.Admin.dll
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.pdb
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.genruntimeconfig.cache
+/Users/giau/Downloads/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/ref/SV22T1020093.Admin.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/appsettings.Development.json
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/appsettings.json
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Admin.staticwebassets.endpoints.json
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Admin.staticwebassets.runtime.json
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Admin
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Admin.deps.json
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Admin.runtimeconfig.json
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Admin.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Admin.pdb
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Azure.Core.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Azure.Identity.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Dapper.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Bcl.AsyncInterfaces.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Data.SqlClient.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Extensions.Caching.Memory.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Extensions.Logging.Abstractions.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Extensions.Options.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Identity.Client.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Identity.Client.Extensions.Msal.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.IdentityModel.Abstractions.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.IdentityModel.Logging.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.IdentityModel.Tokens.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.SqlServer.Server.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Newtonsoft.Json.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/System.ClientModel.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/System.Configuration.ConfigurationManager.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/System.Diagnostics.EventLog.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/System.IdentityModel.Tokens.Jwt.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/System.Memory.Data.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/System.Security.Cryptography.Pkcs.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/System.Security.Cryptography.ProtectedData.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/cs/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/de/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/es/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/fr/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/it/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/ja/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/ko/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/pl/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/pt-BR/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/ru/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/tr/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/zh-Hans/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/zh-Hant/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/unix/lib/net8.0/Microsoft.Data.SqlClient.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/win/lib/net8.0/Microsoft.Data.SqlClient.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/win/lib/net8.0/System.Diagnostics.EventLog.Messages.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/win/lib/net8.0/System.Diagnostics.EventLog.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/win/lib/net8.0/System.Security.Cryptography.Pkcs.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.BusinessLayers.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.DataLayers.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Models.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.BusinessLayers.pdb
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.DataLayers.pdb
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Models.pdb
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.csproj.AssemblyReference.cache
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/rpswa.dswa.cache.json
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.GeneratedMSBuildEditorConfig.editorconfig
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.AssemblyInfoInputs.cache
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.AssemblyInfo.cs
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.csproj.CoreCompileInputs.cache
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.MvcApplicationPartsAssemblyInfo.cache
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.RazorAssemblyInfo.cache
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.RazorAssemblyInfo.cs
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/rjimswa.dswa.cache.json
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/rjsmrazor.dswa.cache.json
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/rjsmcshtml.dswa.cache.json
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/scopedcss/bundle/SV22T1020093.Admin.styles.css
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/scopedcss/projectbundle/SV22T1020093.Admin.bundle.scp.css
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/staticwebassets.build.json
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/staticwebassets.build.json.cache
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/staticwebassets.development.json
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/staticwebassets.build.endpoints.json
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/swae.build.ex.cache
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T102.80623E1A.Up2Date
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/refint/SV22T1020093.Admin.dll
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.pdb
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.genruntimeconfig.cache
+/Users/giau/Downloads/Bản sao SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/ref/SV22T1020093.Admin.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/appsettings.Development.json
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/appsettings.json
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Admin.staticwebassets.endpoints.json
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Admin.staticwebassets.runtime.json
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Admin
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Admin.deps.json
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Admin.runtimeconfig.json
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Admin.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Admin.pdb
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Azure.Core.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Azure.Identity.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Dapper.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Bcl.AsyncInterfaces.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Data.SqlClient.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Extensions.Caching.Memory.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Extensions.Logging.Abstractions.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Extensions.Options.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Identity.Client.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.Identity.Client.Extensions.Msal.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.IdentityModel.Abstractions.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.IdentityModel.Logging.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.IdentityModel.Tokens.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Microsoft.SqlServer.Server.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/Newtonsoft.Json.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/System.ClientModel.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/System.Configuration.ConfigurationManager.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/System.Diagnostics.EventLog.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/System.IdentityModel.Tokens.Jwt.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/System.Memory.Data.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/System.Security.Cryptography.Pkcs.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/System.Security.Cryptography.ProtectedData.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/cs/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/de/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/es/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/fr/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/it/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/ja/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/ko/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/pl/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/pt-BR/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/ru/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/tr/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/zh-Hans/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/zh-Hant/Microsoft.Data.SqlClient.resources.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/unix/lib/net8.0/Microsoft.Data.SqlClient.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/win/lib/net8.0/Microsoft.Data.SqlClient.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/win/lib/net8.0/System.Diagnostics.EventLog.Messages.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/win/lib/net8.0/System.Diagnostics.EventLog.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/runtimes/win/lib/net8.0/System.Security.Cryptography.Pkcs.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.BusinessLayers.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.DataLayers.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Models.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.BusinessLayers.pdb
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.DataLayers.pdb
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/bin/Debug/net8.0/SV22T1020093.Models.pdb
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.csproj.AssemblyReference.cache
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/rpswa.dswa.cache.json
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.GeneratedMSBuildEditorConfig.editorconfig
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.AssemblyInfoInputs.cache
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.AssemblyInfo.cs
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.csproj.CoreCompileInputs.cache
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.MvcApplicationPartsAssemblyInfo.cache
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.RazorAssemblyInfo.cache
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.RazorAssemblyInfo.cs
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/rjimswa.dswa.cache.json
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/rjsmrazor.dswa.cache.json
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/rjsmcshtml.dswa.cache.json
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/scopedcss/bundle/SV22T1020093.Admin.styles.css
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/scopedcss/projectbundle/SV22T1020093.Admin.bundle.scp.css
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/staticwebassets.build.json
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/staticwebassets.build.json.cache
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/staticwebassets.development.json
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/staticwebassets.build.endpoints.json
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/swae.build.ex.cache
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T102.80623E1A.Up2Date
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/refint/SV22T1020093.Admin.dll
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.pdb
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/SV22T1020093.Admin.genruntimeconfig.cache
+/Users/giau/Documents/SV22T1020093/SV22T1020093.Admin/obj/Debug/net8.0/ref/SV22T1020093.Admin.dll

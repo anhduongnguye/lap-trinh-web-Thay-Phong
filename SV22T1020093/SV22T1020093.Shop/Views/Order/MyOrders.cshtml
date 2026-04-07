@@ -1,0 +1,75 @@
+@model OrderSearchInput
+@{
+    ViewData["Title"] = "Đơn hàng của tôi";
+    var result = ViewBag.OrderResult as PagedResult<OrderViewInfo>;
+}
+<h1>Đơn hàng của tôi</h1>
+<form method="post" class="row g-3 mb-4">
+    @Html.AntiForgeryToken()
+    <div class="col-md-4">
+        <label class="form-label">Từ khóa (tên/SĐT — theo hồ sơ đơn hàng admin)</label>
+        <input asp-for="SearchValue" class="form-control" />
+    </div>
+    <div class="col-md-3">
+        <label class="form-label">Trạng thái</label>
+        <select asp-for="Status" class="form-select" asp-items="ViewBag.StatusList as IEnumerable<SelectListItem>"></select>
+    </div>
+    <div class="col-md-2">
+        <label class="form-label">Từ ngày</label>
+        <input asp-for="DateFrom" class="form-control" type="date" />
+    </div>
+    <div class="col-md-2">
+        <label class="form-label">Đến ngày</label>
+        <input asp-for="DateTo" class="form-control" type="date" />
+    </div>
+    <div class="col-md-1 d-flex align-items-end">
+        <input type="hidden" asp-for="Page" />
+        <input type="hidden" asp-for="PageSize" />
+        <button type="submit" class="btn btn-primary w-100">Lọc</button>
+    </div>
+</form>
+
+@if (result != null && result.DataItems.Count > 0)
+{
+    <table class="table table-sm">
+        <thead>
+            <tr>
+                <th>Mã</th>
+                <th>Thời điểm</th>
+                <th>Trạng thái</th>
+                <th>Địa chỉ giao</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var o in result.DataItems)
+            {
+                <tr>
+                    <td>@o.OrderID</td>
+                    <td>@o.OrderTime.ToString("dd/MM/yyyy HH:mm")</td>
+                    <td>@OrderStatusText(o.Status)</td>
+                    <td>@(o.DeliveryProvince) — @(o.DeliveryAddress)</td>
+                    <td><a href="~/Order/Detail/@o.OrderID">Chi tiết</a></td>
+                </tr>
+            }
+        </tbody>
+    </table>
+    <p class="text-muted small">Tổng @result.RowCount đơn — Trang @result.Page</p>
+}
+else
+{
+    <p>Chưa có đơn hàng.</p>
+}
+
+@functions {
+    string OrderStatusText(OrderStatusEnum s) => s switch
+    {
+        OrderStatusEnum.New => "Chờ xác nhận",
+        OrderStatusEnum.Accepted => "Đã duyệt",
+        OrderStatusEnum.Shipping => "Đang giao hàng",
+        OrderStatusEnum.Completed => "Hoàn tất",
+        OrderStatusEnum.Rejected => "Bị từ chối",
+        OrderStatusEnum.Cancelled => "Đã hủy",
+        _ => s.ToString()
+    };
+}

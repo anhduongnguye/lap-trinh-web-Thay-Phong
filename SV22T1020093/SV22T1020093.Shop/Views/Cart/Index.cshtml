@@ -1,0 +1,55 @@
+@model List<OrderDetailViewInfo>
+@{
+    ViewData["Title"] = "Giỏ hàng";
+}
+<h1>Giỏ hàng</h1>
+@if (Model.Count == 0)
+{
+    <p>Giỏ hàng đang trống. <a href="~/Product">Xem mặt hàng</a></p>
+}
+else
+{
+    <table class="table align-middle">
+        <thead>
+            <tr>
+                <th>Hàng</th>
+                <th>Đơn giá</th>
+                <th>Số lượng</th>
+                <th>Thành tiền</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var line in Model)
+            {
+                <tr>
+                    <td>@line.ProductName</td>
+                    <td>@line.SalePrice.ToString("N0") đ</td>
+                    <td style="max-width:8rem">
+                        <form method="post" action="~/Cart/Update" class="d-flex gap-1">
+                            @Html.AntiForgeryToken()
+                            <input type="hidden" name="productId" value="@line.ProductID" />
+                            <input type="hidden" name="salePrice" value="@line.SalePrice" />
+                            <input type="number" name="quantity" value="@line.Quantity" min="0" class="form-control form-control-sm" />
+                            <button type="submit" class="btn btn-sm btn-secondary">Cập nhật</button>
+                        </form>
+                    </td>
+                    <td>@line.TotalPrice.ToString("N0") đ</td>
+                    <td>
+                        <form method="post" action="~/Cart/Remove">
+                            @Html.AntiForgeryToken()
+                            <input type="hidden" name="productId" value="@line.ProductID" />
+                            <button type="submit" class="btn btn-sm btn-outline-danger">Xóa</button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+    <p class="fw-bold">Tổng cộng: @Model.Sum(x => x.TotalPrice).ToString("N0") đ</p>
+    <a class="btn btn-primary" href="~/Order/Checkout">Đặt mua</a>
+    <form method="post" action="~/Cart/Clear" class="d-inline ms-2">
+        @Html.AntiForgeryToken()
+        <button type="submit" class="btn btn-outline-secondary">Xóa giỏ</button>
+    </form>
+}

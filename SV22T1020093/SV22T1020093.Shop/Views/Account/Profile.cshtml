@@ -1,0 +1,42 @@
+@model Customer
+@{
+    ViewData["Title"] = "Thông tin cá nhân";
+}
+<h2>Thông tin cá nhân</h2>
+@if (ViewBag.Success != null)
+{
+    <div class="alert alert-success">@ViewBag.Success</div>
+}
+<form method="post" class="mt-3">
+    @Html.ValidationSummary(false, "", new { @class = "text-danger" })
+    <input type="hidden" asp-for="CustomerID" />
+    <input type="hidden" asp-for="IsLocked" />
+    <div class="mb-3">
+        <label class="form-label">Họ tên</label>
+        <input asp-for="CustomerName" class="form-control" />
+        <span asp-validation-for="CustomerName" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input asp-for="Email" class="form-control" type="email" />
+        <span asp-validation-for="Email" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Tỉnh/thành</label>
+        <select asp-for="Province" class="form-select" asp-items="ViewBag.Provinces as IEnumerable<SelectListItem>"></select>
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Địa chỉ</label>
+        <textarea asp-for="Address" class="form-control" rows="2"></textarea>
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Điện thoại</label>
+        <input asp-for="Phone" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Tên giao dịch</label>
+        <input asp-for="ContactName" class="form-control" />
+    </div>
+    <button type="submit" class="btn btn-primary">Lưu</button>
+    <a href="~/Account/ChangePassword" class="btn btn-outline-secondary">Đổi mật khẩu</a>
+</form>

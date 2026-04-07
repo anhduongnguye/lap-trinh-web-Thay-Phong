@@ -1,0 +1,77 @@
+@model PagedResult<Product>
+@{
+    Layout = null;
+}
+
+<div class="mb-3 text-muted">
+    Có <strong>@Model.RowCount</strong> mặt hàng đang bán phù hợp điều kiện.
+</div>
+
+<div class="row g-3">
+    @foreach (var item in Model.DataItems)
+    {
+        <div class="col-md-4 col-lg-3">
+            <div class="card h-100 card-product">
+                <a href="~/Product/Details/@item.ProductID">
+                    <img class="card-img-top p-2"
+                         src="@(string.IsNullOrWhiteSpace(item.Photo) || item.Photo.Equals("nophoto.png", StringComparison.OrdinalIgnoreCase) ? "https://static.vecteezy.com/system/resources/thumbnails/004/141/669/small/no-photo-or-blank-image-icon-loading-images-or-missing-image-mark-image-not-available-or-image-coming-soon-sign-simple-nature-silhouette-in-frame-isolated-illustration-vector.jpg" : Url.Content($"~/images/products/{item.Photo}"))"
+                         alt="" />
+                </a>
+                <div class="card-body d-flex flex-column">
+                    <h6 class="card-title"><a href="~/Product/Details/@item.ProductID" class="text-decoration-none">@item.ProductName</a></h6>
+                    <p class="card-text fw-bold text-primary fs-5">@item.Price.ToString("N0") đ</p>
+                    <div class="mt-auto d-flex flex-wrap gap-1">
+                        <a class="btn btn-sm btn-outline-primary" href="~/Product/Details/@item.ProductID">Chi tiết</a>
+                        @if (User.IsInRole(WebUserRoles.Customer))
+                        {
+                            <form method="post" action="~/Cart/Add" class="d-inline">
+                                @Html.AntiForgeryToken()
+                                <input type="hidden" name="productId" value="@item.ProductID" />
+                                <input type="hidden" name="quantity" value="1" />
+                                <button type="submit" class="btn btn-sm btn-primary">Thêm giỏ</button>
+                            </form>
+                        }
+                        else
+                        {
+                            <a class="btn btn-sm btn-outline-secondary" href="~/Account/Login" title="Đăng nhập để thêm giỏ">Thêm giỏ</a>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+@if (Model.RowCount == 0)
+{
+    <p class="mt-3">Không có mặt hàng phù hợp.</p>
+}
+
+<div class="card mt-3">
+    <div class="card-footer bg-white border-top-0 pt-3">
+        <ul class="pagination justify-content-center mb-0 flex-wrap">
+            @foreach (var p in Model.GetDisplayPages())
+            {
+                if (p.IsCurrent)
+                {
+                    <li class="page-item active">
+                        <span class="page-link">@p.Page</span>
+                    </li>
+                }
+                else if (p.IsEllipsis)
+                {
+                    <li class="page-item disabled">
+                        <span class="page-link">...</span>
+                    </li>
+                }
+                else
+                {
+                    <li class="page-item">
+                        <a class="page-link" href="javascript:;"
+                           onclick="paginationSearch(event, document.getElementById('formSearch'), @p.Page)">@p.Page</a>
+                    </li>
+                }
+            }
+        </ul>
+    </div>
+</div>

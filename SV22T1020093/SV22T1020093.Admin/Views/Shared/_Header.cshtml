@@ -1,0 +1,55 @@
+﻿@using LiteCommerce.Admin
+<nav class="app-header navbar navbar-expand bg-body-secondary">
+    <div class="container-fluid">
+        @{
+            var user = User.GetUserData();
+            // Xử lý lấy ảnh đại diện, nếu rỗng thì dùng ảnh mặc định
+            var userPhoto = user?.Photo == "nophoto.png" ? "https://upload.wikimedia.org/wikipedia/commons/f/f8/20150523_Naturpark_Saar-Hunsr%C3%BCck_Zerf_Heltern_Feld_und_Kreuzung_IMG_4522_by_sebaso.jpg" : user?.Photo;
+        }
+        
+        <ul class="navbar-nav">
+            <li class="nav-item">
+                <a class="nav-link" data-lte-toggle="sidebar" href="#" role="button">
+                    <i class="bi bi-list"></i>
+                </a>
+            </li>
+            <li class="nav-item d-none d-md-block"><a href="~/" class="nav-link">Trang chủ</a></li>
+        </ul>
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item dropdown user-menu">
+                <a href="#" class="nav-link dropdown-toggle d-flex align-items-center" data-bs-toggle="dropdown">
+                    <img src="@userPhoto" class="user-image rounded-circle shadow-sm" alt="User Image" />
+                    <span class="d-none d-md-inline ms-2">@user?.UserName</span>
+                </a>
+                
+                <ul class="dropdown-menu dropdown-menu-lg dropdown-menu-end shadow">
+                    <li class="user-header text-bg-primary d-flex flex-column align-items-center justify-content-center py-3">
+                        <img src="@userPhoto" class="rounded-circle shadow" alt="User Image" style="width: 80px; height: 80px; object-fit: cover;" />
+                        <p class="mt-2 mb-1 fw-bold">
+                            @user?.DisplayName
+                        </p>
+                        
+                        @if (user?.Roles != null && user.Roles.Any())
+                        {
+                            <div class="d-flex flex-wrap justify-content-center gap-1 mt-1">
+                                @foreach (var role in user.Roles)
+                                {
+                                    <span class="badge bg-light text-primary text-uppercase" style="font-size: 0.75rem;">@role</span>
+                                }
+                            </div>
+                        }
+                    </li>
+                    
+                    <li class="user-footer d-flex justify-content-between bg-light p-3">
+                        <a href="~/Account/ChangePassword" class="btn btn-sm btn-outline-secondary">
+                            <i class="bi bi-key-fill me-1"></i>Đổi mật khẩu
+                        </a>
+                        <a href="~/Account/Logout" class="btn btn-sm btn-outline-danger">
+                            <i class="bi bi-box-arrow-right me-1"></i>Thoát
+                        </a>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+</nav>

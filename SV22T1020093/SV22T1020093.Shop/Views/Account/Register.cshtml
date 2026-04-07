@@ -1,0 +1,45 @@
+@model Customer
+@{
+    ViewData["Title"] = "Đăng ký";
+}
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <h2>Đăng ký tài khoản</h2>
+        <form method="post" class="mt-3">
+            @Html.ValidationSummary(false, "", new { @class = "text-danger" })
+            <div class="mb-3">
+                <label class="form-label">Họ tên</label>
+                <input asp-for="CustomerName" class="form-control" />
+                <span asp-validation-for="CustomerName" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Email (dùng để đăng nhập)</label>
+                <input asp-for="Email" class="form-control" type="email" />
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Mật khẩu</label>
+                <input type="password" name="password" class="form-control" />
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Xác nhận mật khẩu</label>
+                <input type="password" name="confirmPassword" class="form-control" />
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Tỉnh/thành</label>
+                <select asp-for="Province" class="form-select" asp-items="ViewBag.Provinces as IEnumerable<SelectListItem>"></select>
+                <span asp-validation-for="Province" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Địa chỉ</label>
+                <textarea asp-for="Address" class="form-control" rows="2"></textarea>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Điện thoại</label>
+                <input asp-for="Phone" class="form-control" />
+            </div>
+            <button type="submit" class="btn btn-primary">Đăng ký</button>
+            <a href="~/Account/Login" class="btn btn-link">Đã có tài khoản?</a>
+        </form>
+    </div>
+</div>
